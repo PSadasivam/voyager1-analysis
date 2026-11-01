@@ -1,0 +1,12 @@
+{
+  "source": "JPL Horizons, target -31 (Voyager 1), observer 500@399 (geocentre), daily",
+  "light_day_au": 173.1446326173899,
+  "nasa_milestone_utc": "2026-11-18T10:16:07+00:00",
+  "earth_light_time_crosses_one_day": "2026-11-19T02:18+00:00",
+  "sun_distance_crosses_one_light_day": "2027-02-04T21:43+00:00",
+  "post_crossing_minimum": {
+    "date": "2027-04-24",
+    "light_time_min": 1441.4,
+    "margin_min": 1.4
+  }
+}
