@@ -149,9 +149,10 @@ class VoyagerPWSData:
             # Base noise level
             base_noise = np.random.lognormal(mean=-2, sigma=0.5, size=n_freq)
             
-            # Plasma frequency cutoff (~2-4 kHz in interstellar medium)
-            plasma_freq = 2000 + 500 * np.sin(2 * np.pi * i / (n_points / 10))
-            cutoff_effect = np.exp(-(self.frequencies - plasma_freq)**2 / (500**2))
+            # Plasma frequency line, centred on Voyager 1's measured interstellar values:
+            # ~2.6 kHz / 0.08 cm^-3 (Gurnett et al. 2013) to ~3.1 kHz / 0.12 cm^-3 (Ocker et al. 2021).
+            plasma_freq = 2850 + 250 * np.sin(2 * np.pi * i / (n_points / 10))
+            cutoff_effect = np.exp(-(self.frequencies - plasma_freq)**2 / (300**2))
             
             # Langmuir waves near plasma frequency
             langmuir_enhancement = 10 * cutoff_effect
