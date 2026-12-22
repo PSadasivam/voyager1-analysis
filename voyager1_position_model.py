@@ -42,7 +42,7 @@ HELIOPAUSE_AU: float = 121.0
 RATE_AU_PER_YR: float = 3.6
 
 # Pointing direction (J2000): roughly toward the constellation Ophiuchus.
-# Used by trajectory visualisations; not needed for scalar distance.
+# Used by trajectory visualizations; not needed for scalar distance.
 DIRECTION_RA_HOURS: float = 17.22
 DIRECTION_DEC_DEGREES: float = 12.08
 
@@ -66,7 +66,7 @@ def voyager1_distance_au(today: _dt.date | None = None) -> float:
 # One light-day (NASA): 25,902,068,356 km.
 LIGHT_DAY_AU: float = 86_400 / LIGHT_SECONDS_PER_AU
 
-# NASA: Voyager 1 is one light-day from Earth on 18 Nov 2026 at 5:16:07 a.m. EST.
+# NASA: Voyager 1 is one light-day from Earth on Nov 18, 2026, at 5:16:07 a.m. EST.
 ONE_LIGHT_DAY_UTC: _dt.datetime = _dt.datetime(2026, 11, 18, 10, 16, 7, tzinfo=_dt.timezone.utc)
 
 

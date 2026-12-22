@@ -12,7 +12,7 @@ Voyager 1 relative to Earth using the JPL HORIZONS service via
 It also contains helpers for plotting time–series data from
 comma‑separated values (CSV) files or Common Data Format (CDF) files.  
 
-The objective is to develop a simple, extensible entry point for analysing Voyager 1
+The objective is to develop a simple, extensible entry point for analyzing Voyager 1
 science data.
 
 - Added --real-data flag to fetch actual Voyager 1 data from NASA archives
@@ -321,7 +321,7 @@ def fetch_real_voyager_data_alternative() -> Path:
 
 def main(argv: list[str] | None = None) -> None:
     """Entry point for the command line interface."""
-    parser = argparse.ArgumentParser(description='Visualise Voyager 1 ephemeris and science data')
+    parser = argparse.ArgumentParser(description='Visualize Voyager 1 ephemeris and science data')
     parser.add_argument('--csv', type=str, help='Path to a CSV file containing time series data to plot')
     parser.add_argument('--cdf', type=str, help='Path to a CDF file containing time series data to plot')
     parser.add_argument('--real-data', action='store_true', 

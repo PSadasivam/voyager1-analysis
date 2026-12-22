@@ -210,6 +210,16 @@ python verify_voyager_position.py
 4. Update documentation
 5. Submit pull request
 
+## Writing standard
+
+Text in this repository follows US English and month-first dates
+([ADR-007](https://github.com/PSadasivam/deep-space-portal/blob/main/docs/us-english-adr.md)). Code
+identifiers, quotations and cited titles keep their original spelling. Check new text with:
+
+```powershell
+python scripts\check_us_english.py
+```
+
 ## License & Attribution
 
 **License**: MIT License - see `LICENSE` file for details

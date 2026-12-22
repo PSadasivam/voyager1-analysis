@@ -3,8 +3,8 @@ voyager1_light_day.py
 ---------------------
 How far Voyager 1 is from Earth in light-time, around its one light-day milestone.
 
-Fetches daily JPL Horizons ephemerides (Earth-centred), caches them as CSV, and
-plots one-way light-time from Earth alongside the Sun-centred distance in the
+Fetches daily JPL Horizons ephemerides (Earth-centered), caches them as CSV, and
+plots one-way light-time from Earth alongside the Sun-centered distance in the
 same units. Reports when each crosses one light-day and how close Earth's
 orbit brings the light-time back toward 24 hours afterwards.
 
